@@ -1,5 +1,5 @@
 {
-  "title": "Nina",
+  "title": "Nina & Rita",
   "slides": [
     {
       "src": "assets/nina/nina-001.jpg",
@@ -7,37 +7,12 @@
       "alt": "Nina, 11 May 2026"
     },
     {
-      "src": "assets/nina/nina-003.jpg",
-      "date": "2026-06-04",
-      "alt": "Nina, 4 June 2026"
-    },
-    {
       "src": "assets/nina/nina-004.jpg",
       "date": "2026-06-19",
       "alt": "Nina, 19 June 2026"
     },
     {
-      "src": "assets/nina/nina-005.jpg",
-      "date": "2026-06-19",
-      "alt": "Nina, 19 June 2026"
-    },
-    {
-      "src": "assets/nina/nina-006.jpg",
-      "date": "2026-06-26",
-      "alt": "Nina, 26 June 2026"
-    },
-    {
       "src": "assets/nina/nina-007.jpg",
-      "date": "2026-07-12",
-      "alt": "Nina, 12 July 2026"
-    },
-    {
-      "src": "assets/nina/nina-008.jpg",
-      "date": "2026-07-12",
-      "alt": "Nina, 12 July 2026"
-    },
-    {
-      "src": "assets/nina/nina-009.jpg",
       "date": "2026-07-12",
       "alt": "Nina, 12 July 2026"
     },
@@ -62,11 +37,6 @@
       "alt": "Nina, 26 July 2026"
     },
     {
-      "src": "assets/nina/nina-014.jpg",
-      "date": "2026-08-04",
-      "alt": "Nina, 4 August 2026"
-    },
-    {
       "src": "assets/nina/nina-015.jpg",
       "date": "2026-08-16",
       "alt": "Nina, 16 August 2026"
@@ -75,16 +45,6 @@
       "src": "assets/nina/nina-018.jpg",
       "date": "2026-08-23",
       "alt": "Nina, 23 August 2026"
-    },
-    {
-      "src": "assets/nina/nina-019.jpg",
-      "date": "2026-08-23",
-      "alt": "Nina, 23 August 2026"
-    },
-    {
-      "src": "assets/nina/nina-020.jpg",
-      "date": "2026-08-29",
-      "alt": "Nina, 29 August 2026"
     },
     {
       "src": "assets/nina/nina-021.jpg",
@@ -172,11 +132,6 @@
       "alt": "Nina, 11 October 2026"
     },
     {
-      "src": "assets/nina/nina-042.jpg",
-      "date": "2026-10-11",
-      "alt": "Nina, 11 October 2026"
-    },
-    {
       "src": "assets/nina/nina-043.jpg",
       "date": "2026-10-11",
       "alt": "Nina, 11 October 2026"
@@ -235,51 +190,6 @@
       "src": "assets/nina/nina-054.jpg",
       "date": "2026-10-11",
       "alt": "Nina, 11 October 2026"
-    },
-    {
-      "src": "assets/nina/nina-055.jpg",
-      "date": "2026-10-11",
-      "alt": "Nina, 11 October 2026"
-    },
-    {
-      "src": "assets/nina/nina-056.jpg",
-      "date": "2026-10-11",
-      "alt": "Nina, 11 October 2026"
-    },
-    {
-      "src": "assets/nina/nina-057.jpg",
-      "date": "2026-11-13",
-      "alt": "Nina, 13 November 2026"
-    },
-    {
-      "src": "assets/nina/nina-058.jpg",
-      "date": "2026-11-15",
-      "alt": "Nina, 15 November 2026"
-    },
-    {
-      "src": "assets/nina/nina-059.jpg",
-      "date": "2026-11-20",
-      "alt": "Nina, 20 November 2026"
-    },
-    {
-      "src": "assets/nina/nina-060.jpg",
-      "date": "2026-11-20",
-      "alt": "Nina, 20 November 2026"
-    },
-    {
-      "src": "assets/nina/nina-061.jpg",
-      "date": "",
-      "alt": "Nina"
-    },
-    {
-      "src": "assets/nina/nina-062.jpg",
-      "date": "",
-      "alt": "Nina"
-    },
-    {
-      "src": "assets/nina/nina-063.jpg",
-      "date": "",
-      "alt": "Nina"
     },
     {
       "src": "assets/nina/nina-064.jpg",
